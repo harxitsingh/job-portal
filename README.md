@@ -3,7 +3,6 @@
 A full-stack Job Portal web application designed to connect job seekers with relevant job opportunities. The project is currently under development, with the goal of building a platform where users can explore job listings and manage the job application process.
 
 ## 🚀 Project Overview
-
 The aim of this project is to develop a user-friendly job portal with a modern frontend and a backend API for managing job-related data.
 
 The application is being built using the MERN stack, with separate client and server directories.
